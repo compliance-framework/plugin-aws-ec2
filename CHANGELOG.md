@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.4.5](https://github.com/compliance-framework/plugin-aws-ec2/compare/v0.4.4...v0.4.5) (2026-12-09)
+
+
+### Bug Fixes
+
+* **deps:** update aws-sdk-go-v2 monorepo ([#57](https://github.com/compliance-framework/plugin-aws-ec2/issues/57)) ([5e32922](https://github.com/compliance-framework/plugin-aws-ec2/commit/5e329225df8f5e5f89bace1f05ba6886b445209e))
+* **deps:** update aws-sdk-go-v2 monorepo ([#61](https://github.com/compliance-framework/plugin-aws-ec2/issues/61)) ([44811ac](https://github.com/compliance-framework/plugin-aws-ec2/commit/44811ac582a49ecbb7612885dcc2601fa95a303b))
+* **deps:** update module github.com/aws/aws-sdk-go-v2/service/ec2 to v1.351.0 ([#59](https://github.com/compliance-framework/plugin-aws-ec2/issues/59)) ([c5ae84c](https://github.com/compliance-framework/plugin-aws-ec2/commit/c5ae84c4ddcb8377dbe18952bbf09c025f003a4f))
+
 ## [0.4.4](https://github.com/compliance-framework/plugin-aws-ec2/compare/v0.4.3...v0.4.4) (2026-12-02)
 
 
