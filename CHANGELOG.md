@@ -1,5 +1,19 @@
 # Changelog
 
+## [0.4.5](https://github.com/compliance-framework/plugin-aws-ec2/compare/v0.4.4...v0.4.5) (2026-12-24)
+
+
+### Bug Fixes
+
+* **deps:** bump agent to v0.10.0 ([#64](https://github.com/compliance-framework/plugin-aws-ec2/issues/64)) ([ed771fe](https://github.com/compliance-framework/plugin-aws-ec2/commit/ed771feca42b9053f5cbb5d30d6896ace05a7f8d))
+* **deps:** update aws-sdk-go-v2 monorepo ([#57](https://github.com/compliance-framework/plugin-aws-ec2/issues/57)) ([5e32922](https://github.com/compliance-framework/plugin-aws-ec2/commit/5e329225df8f5e5f89bace1f05ba6886b445209e))
+* **deps:** update aws-sdk-go-v2 monorepo ([#61](https://github.com/compliance-framework/plugin-aws-ec2/issues/61)) ([44811ac](https://github.com/compliance-framework/plugin-aws-ec2/commit/44811ac582a49ecbb7612885dcc2601fa95a303b))
+* **deps:** update aws-sdk-go-v2 monorepo ([#63](https://github.com/compliance-framework/plugin-aws-ec2/issues/63)) ([4b29f44](https://github.com/compliance-framework/plugin-aws-ec2/commit/4b29f44f49d5d3e6ef38df09e63c9e12aded0956))
+* **deps:** update aws-sdk-go-v2 monorepo ([#65](https://github.com/compliance-framework/plugin-aws-ec2/issues/65)) ([8e4303d](https://github.com/compliance-framework/plugin-aws-ec2/commit/8e4303df2527b71f9c58542412fcbc7365b72818))
+* **deps:** update module github.com/aws/aws-sdk-go-v2/service/ec2 to v1.351.0 ([#59](https://github.com/compliance-framework/plugin-aws-ec2/issues/59)) ([c5ae84c](https://github.com/compliance-framework/plugin-aws-ec2/commit/c5ae84c4ddcb8377dbe18952bbf09c025f003a4f))
+* **deps:** update module github.com/aws/aws-sdk-go-v2/service/ec2 to v1.356.0 ([#66](https://github.com/compliance-framework/plugin-aws-ec2/issues/66)) ([b722ee6](https://github.com/compliance-framework/plugin-aws-ec2/commit/b722ee610a25d6ef17f1469605e182176bf11afe))
+* **deps:** update security fixes (gomod) [security] ([#62](https://github.com/compliance-framework/plugin-aws-ec2/issues/62)) ([c67914d](https://github.com/compliance-framework/plugin-aws-ec2/commit/c67914dc4d553c2a0f7c59977686023fbf54aeab))
+
 ## [0.4.4](https://github.com/compliance-framework/plugin-aws-ec2/compare/v0.4.3...v0.4.4) (2026-12-02)
 
 
